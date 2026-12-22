@@ -1,5 +1,11 @@
 # MegaMart Retail AWS Hybrid Cloud IaC Blueprint (`ap-southeast-5`)
 
+
+<!-- gkh-badges -->
+[![CI](https://github.com/Zselyka/aws-megamart-iac-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/Zselyka/aws-megamart-iac-blueprint/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/Zselyka/aws-megamart-iac-blueprint?style=flat-square&color=1F4E79)](https://github.com/Zselyka/aws-megamart-iac-blueprint/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-374151.svg?style=flat-square)](./LICENSE) ![Terraform](https://img.shields.io/badge/Terraform-%3E%3D1.6%20%7C%20AWS%20ap--southeast--5-7B42BC?style=flat-square) [![Writeup](https://img.shields.io/badge/Case%20Study-khgan.com-1F4E79?style=flat-square)](https://khgan.com/writing/megamart-aws-hybrid-cloud-architecture/)
+
+> **Companion Technical Case Study**: [MegaMart AWS Hybrid Cloud Architecture Writeup](https://khgan.com/writing/megamart-aws-hybrid-cloud-architecture/) · **Security Policy**: [`SECURITY.md`](./SECURITY.md)
+
 Production-grade Terraform Infrastructure-as-Code (IaC) and zero-dependency static security/compliance policy auditor translating the **MegaMart Retail Sdn Bhd** multi-branch hybrid cloud architecture into repeatable, least-privilege AWS infrastructure targeting **AWS Asia Pacific (Malaysia) (`ap-southeast-5`)**.
 
 > **Scope & Sanitization Note**: This repository encodes the **production target blueprint** (`ap-southeast-5`, private application subnets, HTTPS TLS 1.3/1.2 ALB, IMDSv2, KMS encryption, Secrets Manager, Multi-AZ RDS SQL Server, VPC Flow Logs, and AWS Backup). All account identifiers (`<AWS_ACCOUNT_ID>`), ACM certificate ARNs (`<ACM_CERT_ID>`), and branch WAN placeholders (`203.0.113.10`, RFC 5737) are sanitized with zero hardcoded credentials or production secrets.
