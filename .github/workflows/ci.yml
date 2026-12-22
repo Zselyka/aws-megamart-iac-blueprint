@@ -1,0 +1,14 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run AWS IaC compliance validator self-test
+        run: python3 scripts/validate_aws_blueprint.py --self-test
+      - name: Audit Terraform blueprint for ap-southeast-5 PDPA/PCI controls
+        run: python3 scripts/validate_aws_blueprint.py terraform
